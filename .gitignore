@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+data/
+*.joblib
+*.keras
+*.npz
+*.npy
